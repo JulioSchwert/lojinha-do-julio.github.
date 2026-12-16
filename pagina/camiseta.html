@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camiseta "Hello World" - Lojinha do Júlio</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🛒 Lojinha do Júlio</h1>
+    <a href="../index.html">← Voltar ao catálogo</a>
+    <a href="carrinho.html" class="botao-carrinho">
+      Carrinho (<span id="contador-carrinho">0</span>)
+    </a>
+  </header>
+
+  <main class="detalhe-produto">
+    <img src="../img/camiseta.svg" alt="Camiseta do código">
+    <div class="info">
+      <h2>Camiseta "Hello World"</h2>
+      <p class="preco">R$ 49,90</p>
+      <p>
+        Camiseta 100% algodão com a frase mais famosa do mundo da programação.
+        Perfeita para ir à aula e provar que você já entendeu o básico.
+      </p>
+      <button id="botao-adicionar" class="botao">Adicionar ao carrinho</button>
+      <p id="mensagem"></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Projeto de estudo - 1º semestre de Ciência da Programação</p>
+  </footer>
+
+  <script src="../js/produtos.js"></script>
+  <script src="../js/carrinho.js"></script>
+  <script src="../js/produto.js"></script>
+</body>
+</html>

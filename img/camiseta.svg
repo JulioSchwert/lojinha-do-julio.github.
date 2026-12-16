@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="220" viewBox="0 0 300 220">
+  <rect width="300" height="220" fill="#eaf2f8"/>
+  <path d="M90 60 L60 80 L75 105 L90 95 L90 180 L210 180 L210 95 L225 105 L240 80 L210 60 L190 60 Q150 90 110 60 Z"
+        fill="#2980b9" stroke="#1f6391" stroke-width="3"/>
+  <text x="150" y="140" text-anchor="middle" fill="white" font-family="Arial" font-size="18">
+    Hello World
+  </text>
+</svg>

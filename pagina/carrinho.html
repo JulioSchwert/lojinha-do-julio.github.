@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu carrinho - Lojinha do Júlio</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🛒 Lojinha do Júlio</h1>
+    <a href="../index.html">← Voltar ao catálogo</a>
+  </header>
+
+  <main>
+    <h2>Meu carrinho</h2>
+
+    <ul id="lista-carrinho" class="lista-carrinho"></ul>
+
+    <p id="carrinho-vazio">Seu carrinho está vazio. 🐛</p>
+
+    <div class="total">
+      <strong>Total: R$ <span id="valor-total">0,00</span></strong>
+    </div>
+
+    <button id="botao-finalizar" class="botao">Finalizar compra</button>
+    <p id="mensagem-compra"></p>
+  </main>
+
+  <footer>
+    <p>Projeto de estudo - 1º semestre de Ciência da Programação</p>
+  </footer>
+
+  <script src="../js/produtos.js"></script>
+  <script src="../js/carrinho.js"></script>
+  <script src="../js/pagina-carrinho.js"></script>
+</body>
+</html>

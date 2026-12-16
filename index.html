@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lojinha do Júlio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🛒 Lojinha do Júlio</h1>
+    <p>Produtos feitos por um calouro de Ciência da Programação</p>
+    <a href="pagina/carrinho.html" class="botao-carrinho">
+      Meu carrinho (<span id="contador-carrinho">0</span>)
+    </a>
+  </header>
+
+  <main>
+    <h2>Catálogo de produtos</h2>
+
+    <section class="lista-produtos">
+      <article class="card-produto">
+        <img src="img/camiseta.svg" alt="Camiseta do código">
+        <h3>Camiseta "Hello World"</h3>
+        <p class="preco">R$ 49,90</p>
+        <a href="pagina/camiseta.html" class="botao">Ver detalhes</a>
+      </article>
+
+      <article class="card-produto">
+        <img src="img/caneca.svg" alt="Caneca do programador">
+        <h3>Caneca "Café & Código"</h3>
+        <p class="preco">R$ 29,90</p>
+        <a href="pagina/caneca.html" class="botao">Ver detalhes</a>
+      </article>
+
+      <article class="card-produto">
+        <img src="img/adesivo.svg" alt="Adesivo de bug">
+        <h3>Adesivo "Isso não é um bug"</h3>
+        <p class="preco">R$ 9,90</p>
+        <a href="pagina/adesivo.html" class="botao">Ver detalhes</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Website - CPW</p>
+  </footer>
+
+  <script src="js/produtos.js"></script>
+  <script src="js/carrinho.js"></script>
+</body>
+</html>
